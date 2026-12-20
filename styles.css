@@ -249,6 +249,19 @@ h1 span {
   border-color: #080d09;
 }
 
+.pixel-button-github {
+  background: #090d12;
+  color: #f0f6fc;
+  border-color: #000;
+}
+
+.github-icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
 .button-icon {
   font-size: 19px;
   line-height: 1;
