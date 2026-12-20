@@ -673,6 +673,11 @@ h1 span {
   min-height: 495px;
 }
 
+.screenshot-card.screenshot-catalog {
+  grid-column: 1 / -1;
+  min-height: 420px;
+}
+
 .screenshot-card img {
   position: absolute;
   inset: 0;
@@ -976,6 +981,10 @@ footer a {
     min-height: 420px;
   }
 
+  .screenshot-card.screenshot-catalog {
+    grid-column: 1 / span 2;
+  }
+
   .download-slab {
     align-items: flex-start;
     flex-direction: column;
@@ -1051,6 +1060,11 @@ footer a {
   .screenshot-card.screenshot-wide {
     grid-column: auto;
     min-height: 280px;
+  }
+
+  .screenshot-card.screenshot-catalog {
+    grid-column: auto;
+    min-height: 240px;
   }
 
   .screenshot-card {
