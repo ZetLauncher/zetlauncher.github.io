@@ -620,6 +620,37 @@ h1 span {
     #59b33e;
 }
 
+.adfree-icon {
+  background:
+    linear-gradient(45deg, transparent 42%, #d9ffbf 42% 58%, transparent 58%),
+    linear-gradient(-45deg, transparent 42%, #d9ffbf 42% 58%, transparent 58%),
+    #59b33e;
+}
+
+.source-icon {
+  background:
+    linear-gradient(90deg, transparent 20%, #d9ffbf 20% 32%, transparent 32%),
+    linear-gradient(90deg, transparent 68%, #d9ffbf 68% 80%, transparent 80%),
+    linear-gradient(0deg, transparent 44%, #d9ffbf 44% 56%, transparent 56%),
+    #59b33e;
+}
+
+.modrinth-icon {
+  background:
+    radial-gradient(circle at 50% 50%, #d9ffbf 0 12%, transparent 13%),
+    linear-gradient(90deg, transparent 35%, #d9ffbf 35% 65%, transparent 65%),
+    linear-gradient(0deg, transparent 35%, #d9ffbf 35% 65%, transparent 65%),
+    #59b33e;
+}
+
+.isolation-icon {
+  background:
+    linear-gradient(90deg, transparent 44%, #d9ffbf 44% 56%, transparent 56%),
+    linear-gradient(0deg, transparent 44%, #d9ffbf 44% 56%, transparent 56%),
+    radial-gradient(circle at 50% 50%, transparent 0 25%, #d9ffbf 26% 34%, transparent 35%),
+    #59b33e;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: 1.35fr .65fr;
